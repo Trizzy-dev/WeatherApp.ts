@@ -12,7 +12,7 @@ interface SearchBarProps {
 
 function SearchBar({city, setCity, searchWeather, loading,}: SearchBarProps) {
   return (
-    <>
+    <div className="search-container">
       <input
         type="text"
         placeholder="Enter city name..."
@@ -35,7 +35,7 @@ function SearchBar({city, setCity, searchWeather, loading,}: SearchBarProps) {
           ? "Searching..."
           : "Search"}
       </button>
-    </>
+    </div>
   )
 }
 

@@ -3,6 +3,8 @@ import SearchBar from "./components/SearchBar"
 import WeatherCard from "./components/WeatherCard"
 import type { WeatherData } from "./types/Weather"
 
+import "./App.css"
+
 function App() {
   const [city, setCity] =
     useState("")
@@ -80,8 +82,8 @@ function App() {
     }
 
   return (
-    <div>
-      <h1>Weather App</h1>
+    <div className="app">
+      <h1 className="title">Weather App</h1>
 
       <SearchBar
         city={city}
@@ -91,11 +93,11 @@ function App() {
       />
 
       {loading && (
-        <p>Loading...</p>
+        <p className="status">Loading...</p>
       )}
 
       {error && (
-        <p>{error}</p>
+        <p className="error">{error}</p>
       )}
 
       {weather && (

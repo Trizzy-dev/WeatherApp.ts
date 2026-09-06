@@ -8,7 +8,7 @@ function WeatherCard({
   weather,
 }: WeatherCardProps) {
   return (
-    <div>
+    <div className="weather-card">
       <h2>
         {weather.location.name}
       </h2>
